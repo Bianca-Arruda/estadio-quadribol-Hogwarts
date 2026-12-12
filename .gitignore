@@ -1,0 +1,31 @@
+# ambientes virtuais
+.venv/
+venv/
+env/
+
+# cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# configurações de editores
+.vscode/
+.idea/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# logs e arquivos temporários
+*.log
+*.tmp
+
+# arquivos de ambiente e credenciais
+.env
+.env.*
+
+# arquivos temporários de gravação
+*.mp4
+*.avi
+*.mov
